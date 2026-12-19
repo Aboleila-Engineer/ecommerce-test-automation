@@ -1,5 +1,21 @@
 package com.ecommerce.tests;
 
-public class ProductsTest {
+import com.ecommerce.utils.BaseTest;
+
+
+
+
+
+
+public class ProductsTest  extends BaseTest {
+	
+	
+	
+	
+	
+	
+	
+	
+	
 
 }

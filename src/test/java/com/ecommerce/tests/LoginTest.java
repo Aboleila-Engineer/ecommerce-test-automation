@@ -1,5 +1,16 @@
 package com.ecommerce.tests;
 
-public class LoginTest {
+import com.ecommerce.utils.BaseTest;
+
+
+
+
+public class LoginTest   extends BaseTest {
+	
+	
+	
+	
+	
+	
 
 }

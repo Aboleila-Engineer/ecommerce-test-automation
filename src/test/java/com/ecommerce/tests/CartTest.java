@@ -1,5 +1,15 @@
 package com.ecommerce.tests;
 
-public class CartTest {
+import com.ecommerce.utils.BaseTest;
+
+
+
+
+public class CartTest  extends BaseTest {
+	
+	
+	
+	
+	
 
 }
